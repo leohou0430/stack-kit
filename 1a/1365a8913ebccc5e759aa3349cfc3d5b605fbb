@@ -1,0 +1,19 @@
+README.md
+  s_1ea78f6a6f3d4d::t_f13ac774f9ddda 3,5,7-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1a1365a8913ebccc5e759aa3349cfc3d5b605fbb",
+  "prompts": {},
+  "sessions": {
+    "s_1ea78f6a6f3d4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25155-be82-7792-9f79-b70f1b05dd63",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "houbaosheng <houbaosheng@inke.cn>"
+    }
+  }
+}
