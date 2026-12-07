@@ -1,0 +1,117 @@
+LICENSE
+  s_ce73cda397a492::t_57c56c81fcf07d 1-21
+README.md
+  s_ce73cda397a492::t_b1cd85274cc42f 1-10
+SKILL.md
+  s_ce73cda397a492::t_a4bf5bf2ed148c 1-77
+agents/openai.yaml
+  s_ce73cda397a492::t_54d1b17103dfd5 1-4
+assets/audit-report.md
+  s_ce73cda397a492::t_1eab013fe7eb37 1-13
+assets/java-vue/.editorconfig
+  s_ce73cda397a492::t_e6ae4a0469a1f1 1-12
+assets/java-vue/.env.example
+  s_ce73cda397a492::t_e5508cfb351ee2 1-2
+assets/java-vue/.github/workflows/quality.yml
+  s_ce73cda397a492::t_b747a5cdc60e21 1-38
+assets/java-vue/.gitignore
+  s_ce73cda397a492::t_bea9e9873e9e98 1-8
+assets/java-vue/.springjavaformatconfig
+  s_ce73cda397a492::t_1717c833eb6eea 1
+assets/java-vue/README.md
+  s_ce73cda397a492::t_f385749b427128 1-30
+assets/java-vue/api/openapi.json
+  s_ce73cda397a492::t_a22ba9f2b197fc 1-51
+assets/java-vue/config/checkstyle/checkstyle.xml
+  s_ce73cda397a492::t_e8e358156327d6 1-46
+assets/java-vue/lombok.config
+  s_ce73cda397a492::t_4f32b8aca325d6 1-2
+assets/java-vue/pom.xml
+  s_ce73cda397a492::t_7607b7a3115eaf 1-205
+assets/java-vue/postgresql/.env.example
+  s_ce73cda397a492::t_c2a3f48e052f2c 1-4
+assets/java-vue/postgresql/V001__create_exhibit_label.sql
+  s_ce73cda397a492::t_97d98765f4671b 1-5
+assets/java-vue/postgresql/V002__add_visibility.sql
+  s_ce73cda397a492::t_b6de837e7542fd 1-11
+assets/java-vue/postgresql/verify.sql
+  s_ce73cda397a492::t_82f92cb8319ca5 1-43
+assets/java-vue/scripts/smoke.py
+  s_ce73cda397a492::t_f535834ec389df 1-115
+assets/java-vue/src/main/java/example/catalog/Catalog.java
+  s_ce73cda397a492::t_705cde7fc55749 1-22
+assets/java-vue/src/main/java/example/catalog/CatalogApplication.java
+  s_ce73cda397a492::t_fd9e015e75baee 1-13
+assets/java-vue/src/main/java/example/catalog/CatalogController.java
+  s_ce73cda397a492::t_850cb9e4c06e88 1-24
+assets/java-vue/src/main/resources/application-postgresql.properties
+  s_ce73cda397a492::t_8425b50c5f9d42 1-8
+assets/java-vue/src/main/resources/application.properties
+  s_ce73cda397a492::t_6c2d8934e60587 1-3
+assets/java-vue/src/test/java/example/catalog/CatalogTest.java
+  s_ce73cda397a492::t_1e3ac6345d6392 1-17
+assets/java-vue/web/.npmrc
+  s_ce73cda397a492::t_8b144b488bd551 1
+assets/java-vue/web/.prettierignore
+  s_ce73cda397a492::t_e9df77a8b49395 1-3
+assets/java-vue/web/.prettierrc.json
+  s_ce73cda397a492::t_fd048de3ea6e6a 1-4
+assets/java-vue/web/eslint.config.js
+  s_ce73cda397a492::t_8d84d9b955ac5a 1-13
+assets/java-vue/web/index.html
+  s_ce73cda397a492::t_6155c41e1d501b 1-12
+assets/java-vue/web/package-lock.json
+  s_ce73cda397a492::t_6a5cc8efb542b9 1-3281
+assets/java-vue/web/package.json
+  s_ce73cda397a492::t_acd6b266629280 1-36
+assets/java-vue/web/src/CatalogPage.vue
+  s_ce73cda397a492::t_a0aded4cc96f9c 1-47
+assets/java-vue/web/src/api.ts
+  s_ce73cda397a492::t_3f3cf38f4b2832 1-40
+assets/java-vue/web/src/main.ts
+  s_ce73cda397a492::t_2486df5d7a5deb 1-4
+assets/java-vue/web/test/api.test.ts
+  s_ce73cda397a492::t_6acfff9d0f0b6e 1-11
+assets/java-vue/web/tsconfig.json
+  s_ce73cda397a492::t_5bb2556f636190 1-13
+assets/java-vue/web/vite.config.ts
+  s_ce73cda397a492::t_6845f4732a0155 1-11
+references/acceptance-example.md
+  s_ce73cda397a492::t_788448c421f9a7 1-30
+references/ai-workflows.md
+  s_ce73cda397a492::t_8a5302a8a54e8d 1-29
+references/checkstyle.md
+  s_ce73cda397a492::t_5338ea3cc621b4 1-54
+references/delivery.md
+  s_ce73cda397a492::t_b655f131779baf 1-51
+references/engineering.md
+  s_ce73cda397a492::t_cc65f8bf265bac 1-44
+references/failure-patterns.md
+  s_ce73cda397a492::t_97629789a53154 1-24
+references/frontend.md
+  s_ce73cda397a492::t_15296249df2641 1-52
+references/security-data.md
+  s_ce73cda397a492::t_8a10dfc60675de 1-29
+references/templates.md
+  s_ce73cda397a492::t_1b64aa6386f7fe 1-43
+scripts/package_skill.py
+  s_ce73cda397a492::t_02173571124f9d 1-85
+scripts/public-files.txt
+  s_ce73cda397a492::t_2e067576c14093 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6f6b90351c8d47bf5e2565daa619c4126dd6e85",
+  "prompts": {},
+  "sessions": {
+    "s_ce73cda397a492": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f0c-27c2-7712-86f5-13ebde28c97b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "houbaosheng <houbaosheng@inke.cn>"
+    }
+  }
+}
