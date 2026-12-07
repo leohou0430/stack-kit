@@ -1,0 +1,38 @@
+name: Quality
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24.15.0'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Check and build Web
+        working-directory: web
+        run: |
+          npm ci
+          npm run check
+          npm run build
+      - name: Check and package Java
+        run: mvn -B clean verify
+      - name: Start and verify the packaged application
+        run: python3 scripts/smoke.py

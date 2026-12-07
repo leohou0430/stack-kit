@@ -1,0 +1,4 @@
+interface:
+  display_name: "全栈工具包"
+  short_description: "创建具备可验证工程基线的前后端应用，并检查依赖、模块、配置、安全和交付缺口"
+  default_prompt: "使用 $stack-kit 只读检查当前前后端项目，按影响列出工程缺口、证据和复验条件。"
