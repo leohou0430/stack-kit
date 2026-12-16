@@ -25,6 +25,16 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.13'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24.15.0'
+          cache: npm
+          cache-dependency-path: skills/stack-kit/assets/java-vue/web/package-lock.json
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
       - name: Check tag against skill version
         run: |
           python3 - <<'PY'
@@ -53,8 +63,13 @@ jobs:
           "$RUNNER_TEMP/skills-ref/bin/skills-ref" validate skills/stack-kit
           python3 -m unittest discover -s tests -v
           python3 skills/stack-kit/scripts/package_skill.py dist/stack-kit.zip
-          python3 tests/inventory.py dist/stack-kit.zip > dist/inventory.json
           sha256sum dist/stack-kit.zip > dist/stack-kit.zip.sha256
+          unzip -q dist/stack-kit.zip -d dist
+          python3 dist/stack-kit/scripts/package_skill.py dist/repacked.zip
+          cmp dist/stack-kit.zip dist/repacked.zip
+          python3 dist/stack-kit/scripts/audit_report.py dist/stack-kit/assets/audit-example.json > /dev/null
+          (cd dist/stack-kit/assets/java-vue && sh scripts/verify.sh --all)
+          python3 tests/inventory.py dist/stack-kit.zip > dist/inventory.json
       - name: Attest the distribution
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
