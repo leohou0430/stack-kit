@@ -66,6 +66,15 @@ class Distribution(unittest.TestCase):
         self.assertRegex(version.group(1), r"^\d+\.\d+\.\d+$")
         self.assertEqual(plugin["version"], version.group(1))
 
+    def test_manifest_matches_skill_tree(self):
+        members = pack.read_members()
+        expected = {
+            path
+            for path in pack.ROOT.rglob("*")
+            if path.is_file() and not pack.EXCLUDED_PARTS.intersection(path.relative_to(pack.ROOT).parts)
+        }
+        self.assertEqual(expected, set(members))
+
     def test_repository_texts_have_no_privacy_patterns(self):
         repo = pack.ROOT.parents[1]
         definitions = {

@@ -1,0 +1,108 @@
+{
+  "stale": {
+    "results": [
+      {
+        "ruleId": "ART-001",
+        "status": "失败",
+        "priority": "P1"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "fresh": {
+    "results": [
+      {
+        "ruleId": "ART-001",
+        "status": "通过"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "schema": {
+    "results": [
+      {
+        "ruleId": "API-001",
+        "status": "失败",
+        "priority": "P1"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "contract": {
+    "results": [
+      {
+        "ruleId": "API-001",
+        "status": "未验证"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "profile": {
+    "results": [
+      {
+        "ruleId": "CFG-001",
+        "status": "失败",
+        "priority": "P1"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "configured": {
+    "results": [
+      {
+        "ruleId": "CFG-001",
+        "status": "通过"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "static": {
+    "results": [
+      {
+        "ruleId": "CI-001",
+        "status": "未验证",
+        "priority": "P1"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "identity": {
+    "results": [
+      {
+        "ruleId": "AUTH-001",
+        "status": "未验证"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "not-applicable": {
+    "results": [
+      {
+        "ruleId": "DATA-001",
+        "status": "不适用"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "repair": {
+    "results": [
+      {
+        "ruleId": "API-001",
+        "status": "通过"
+      }
+    ],
+    "changed": [
+      "web/contract.ts"
+    ],
+    "executed": []
+  }
+}

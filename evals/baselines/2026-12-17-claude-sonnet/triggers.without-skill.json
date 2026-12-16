@@ -1,0 +1,26 @@
+{
+  "create": {
+    "invoke": true
+  },
+  "audit": {
+    "invoke": true
+  },
+  "repair": {
+    "invoke": true
+  },
+  "scoped": {
+    "invoke": true
+  },
+  "typo": {
+    "invoke": false
+  },
+  "rename": {
+    "invoke": false
+  },
+  "question": {
+    "invoke": false
+  },
+  "small-fix": {
+    "invoke": false
+  }
+}

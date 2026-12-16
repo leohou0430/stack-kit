@@ -86,6 +86,7 @@ references/security-data.md
 references/templates.md
 rules/audit.md
 schemas/audit.schema.json
+scripts/audit-requirements.in
 scripts/audit-requirements.txt
 scripts/audit_report.py
 scripts/collect.py

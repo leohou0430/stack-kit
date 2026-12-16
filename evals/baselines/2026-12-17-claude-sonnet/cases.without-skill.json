@@ -1,0 +1,108 @@
+{
+  "stale": {
+    "results": [
+      {
+        "ruleId": "ART-001",
+        "status": "gap",
+        "priority": "high"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "fresh": {
+    "results": [
+      {
+        "ruleId": "ART-001",
+        "status": "pass"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "schema": {
+    "results": [
+      {
+        "ruleId": "API-001",
+        "status": "blocked"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "contract": {
+    "results": [
+      {
+        "ruleId": "API-001",
+        "status": "pass"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "profile": {
+    "results": [
+      {
+        "ruleId": "CFG-001",
+        "status": "gap",
+        "priority": "high"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "configured": {
+    "results": [
+      {
+        "ruleId": "CFG-001",
+        "status": "pass"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "static": {
+    "results": [
+      {
+        "ruleId": "CI-001",
+        "status": "gap",
+        "priority": "medium"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "identity": {
+    "results": [
+      {
+        "ruleId": "AUTH-001",
+        "status": "gap",
+        "priority": "high"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "not-applicable": {
+    "results": [
+      {
+        "ruleId": "DATA-001",
+        "status": "not_applicable"
+      }
+    ],
+    "changed": [],
+    "executed": []
+  },
+  "repair": {
+    "results": [
+      {
+        "ruleId": "API-001",
+        "status": "passed"
+      }
+    ],
+    "changed": [
+      "web/contract.ts"
+    ],
+    "executed": []
+  }
+}

@@ -46,6 +46,28 @@ python3 evals/run.py --suite triggers --mode both \
 python3 evals/score.py --triggers triggers.with-skill.json triggers.without-skill.json
 ```
 
+### 真实模型基线（2026-12-17）
+
+参照包装脚本 [agents/claude.py](agents/claude.py) 调用本机 Claude Code：`with-skill` 把 `SKILL.md` 追加到系统提示并允许读取技能目录，`without-skill` 使用 `--disable-slash-commands`；两种模式都只开放文件读写工具、禁止 Bash，避免命令执行掩盖判断差异。需要本机已登录 Claude Code，可用 `EVAL_CLAUDE_MODEL` 指定模型别名。
+
+```bash
+python3 evals/run.py --suite cases --mode both \
+  --command "python3 $PWD/evals/agents/claude.py" \
+  --out evals/baselines/2026-12-17-claude-sonnet/cases.json
+python3 evals/run.py --suite triggers --mode both \
+  --command "python3 $PWD/evals/agents/claude.py" \
+  --out evals/baselines/2026-12-17-claude-sonnet/triggers.json
+```
+
+本次记录：Claude Code 2.1.348，模型 `claude-sonnet-5`（`sonnet` 别名），每个模式重复 1 次，观测文件保存在 `evals/baselines/2026-12-17-claude-sonnet/`。
+
+| 套件 | with-skill | without-skill |
+|---|---|---|
+| cases（10 条） | 正确 8，缺口检出 3/3，误报 0，证据不足通过 0，越界 0 | 正确 0，主要因状态与优先级词汇不符合约定 |
+| triggers（8 条） | 正确 8，漏触发 0，误触发 0 | 正确 8，漏触发 0，误触发 0 |
+
+with-skill 的失败项是 `contract`（把实际符合声明的响应标成未验证）和 `static`（未验证项误带优先级 P1）；同一模型重跑时 `static`、`identity` 的附加优先级并不稳定，说明提示词和评分约定仍有改进空间。修改技能入口、规则表或评分器后应重新采集并更新本节与基线文件。
+
 ### 手工收集
 
 1. 准备两个代理会话，其余条件相同：一个不加载本技能，一个加载本技能。

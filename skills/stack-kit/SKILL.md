@@ -4,7 +4,7 @@ description: 为前后端应用建立工程基线或审计工程缺口时使用�
 license: MIT
 compatibility: 规则本身没有环境要求。报告校验器需要 Python 3.10 及以上和 jsonschema；可运行样板需要 JDK 21、Node 24.15+ 或 26+、Python 3。
 metadata:
-  version: "2.0.0"
+  version: "2.0.1"
 ---
 
 # 全栈工具包

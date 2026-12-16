@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-17
+
+### 新增
+
+- 真实模型评测包装脚本 `evals/agents/claude.py` 和首份 Claude Sonnet 基线记录。
+- 清单测试确保公共文件清单与技能目录内容一致。
+
+### 变更
+
+- 公共文件清单加入 `scripts/audit-requirements.in`，ZIP 分发包与 `npx skills add` 安装内容保持一致。
+- 依赖更新：Maven Wrapper 3.3.4、build-helper-maven-plugin 3.9.0，GitHub Actions 升级到当前主版本并继续固定提交哈希。
+- Dependabot 忽略与最低 Node 24 基线冲突的 `@types/node` 主版本和当前工具链不兼容的 TypeScript 主版本。
+
 ## [2.0.0] - 2026-12-16
 
 ### 新增

@@ -1,7 +1,7 @@
 {
   "name": "stack-kit",
   "description": "为前后端应用建立工程基线，并按规则号和证据审计现有项目的工程缺口。",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "license": "MIT",
   "repository": "https://github.com/leohou0430/stack-kit",
   "skills": "./skills/",
