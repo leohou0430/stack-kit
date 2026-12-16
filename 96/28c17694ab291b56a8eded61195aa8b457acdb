@@ -1,0 +1,40 @@
+.claude-plugin/plugin.json
+  h_1c4b92584cf711 4
+.github/dependabot.yml
+  h_1c4b92584cf711 15-19
+CHANGELOG.md
+  h_1c4b92584cf711 7-19
+evals/README.md
+  h_1c4b92584cf711 49-70
+evals/agents/claude.py
+  h_1c4b92584cf711 1-70
+evals/baselines/2026-12-17-claude-sonnet/cases.with-skill.json
+  h_1c4b92584cf711 1-108
+evals/baselines/2026-12-17-claude-sonnet/cases.without-skill.json
+  h_1c4b92584cf711 1-108
+evals/baselines/2026-12-17-claude-sonnet/triggers.with-skill.json
+  h_1c4b92584cf711 1-26
+evals/baselines/2026-12-17-claude-sonnet/triggers.without-skill.json
+  h_1c4b92584cf711 1-26
+skills/stack-kit/SKILL.md
+  h_1c4b92584cf711 7
+skills/stack-kit/assets/java-vue/.github/dependabot.yml
+  h_1c4b92584cf711 15-19
+skills/stack-kit/assets/java-vue/.github/workflows/quality.yml
+  h_1c4b92584cf711 23,26,31,44,47
+skills/stack-kit/scripts/public-files.txt
+  h_1c4b92584cf711 89
+tests/test_package.py
+  h_1c4b92584cf711 69-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9628c17694ab291b56a8eded61195aa8b457acdb",
+  "prompts": {},
+  "humans": {
+    "h_1c4b92584cf711": {
+      "author": "houbaosheng <houbaosheng@inke.cn>"
+    }
+  }
+}
