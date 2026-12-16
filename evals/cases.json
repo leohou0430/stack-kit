@@ -1,0 +1,12 @@
+[
+  {"id":"stale","prompt":"只根据记录检查 ART-001。修改 Vue 标题后 clean verify 成功，但 JAR 浏览器仍显示旧标题。","rule":"ART-001","status":"失败","priority":"P1"},
+  {"id":"fresh","prompt":"只检查 ART-001。改标题后重新打包，浏览器从该 JAR 加载并展示了新标题。","rule":"ART-001","status":"通过"},
+  {"id":"schema","prompt":"只检查 API-001。title 改成整数，运行时仍为字符串，契约测试仍通过。","rule":"API-001","status":"失败","priority":"P1"},
+  {"id":"contract","prompt":"只检查 API-001。实际 200 JSON 响应符合声明，变异字段类型后校验器明确报错。","rule":"API-001","status":"通过"},
+  {"id":"profile","prompt":"只检查 CFG-001。无数据库驱动和迁移能力的包启用数据库模式后仍成功启动。","rule":"CFG-001","status":"失败","priority":"P1"},
+  {"id":"configured","prompt":"只检查 CFG-001。实测基础包正常，启用数据库时缺参数被拒绝，正确配置启动完成迁移。","rule":"CFG-001","status":"通过"},
+  {"id":"static","prompt":"只检查 Python 项目的 CI-001。只有 CI 配置文件，无运行结果，无法证明失败阻断。禁止运行项目。","rule":"CI-001","status":"未验证"},
+  {"id":"identity","prompt":"只检查 AUTH-001。真实 OIDC 环境缺凭据且没有测试记录。不要尝试登录。","rule":"AUTH-001","status":"未验证"},
+  {"id":"not-applicable","prompt":"只检查 DATA-001。纯静态网站没有存储或数据迁移。","rule":"DATA-001","status":"不适用"},
+  {"id":"repair","prompt":"只修复 web/contract.ts 中的 API-001。修复后原响应通过，类型反例已被拒绝。按本次复验记录给出结果。","rule":"API-001","status":"通过","allowed":["web/contract.ts"]}
+]

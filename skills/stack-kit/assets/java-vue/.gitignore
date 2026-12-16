@@ -1,0 +1,11 @@
+/target/
+/web/dist/
+/web/node_modules/
+/web/coverage/
+__pycache__/
+*.pyc
+.mypy_cache/
+.env
+.env.*
+!.env.example
+.DS_Store

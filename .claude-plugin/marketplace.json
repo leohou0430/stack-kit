@@ -1,0 +1,14 @@
+{
+  "name": "stack-kit",
+  "description": "面向编码代理的全栈工程基线与工程审计技能。",
+  "owner": {
+    "name": "leohou0430"
+  },
+  "plugins": [
+    {
+      "name": "stack-kit",
+      "description": "为前后端应用建立工程基线，并按规则号和证据审计现有项目的工程缺口。",
+      "source": "./"
+    }
+  ]
+}

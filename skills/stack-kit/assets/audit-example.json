@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.1",
+  "reportId": "sample-1",
+  "mode": "检查",
+  "revision": "sample-v1",
+  "scope": "目录查询接口",
+  "target": "本地可交付，隔离运行的样板",
+  "executed": [
+    {"command": "node web/contract.ts http://127.0.0.1:8080", "scope": "从制品启动的样板"}
+  ],
+  "skipped": [
+    {"check": "浏览器复验", "reason": "合成示例未执行"}
+  ],
+  "results": [{
+    "ruleId": "API-001",
+    "findingId": "F-001",
+    "subject": "listExhibits",
+    "status": "失败",
+    "priority": "P1",
+    "evidence": [{
+      "level": "隔离运行",
+      "location": "web/contract.ts",
+      "expected": "类型错误时拒绝响应",
+      "observed": "合成反例中 title 声明为整数，字符串响应仍被接受"
+    }],
+    "impact": "错误的返回类型可能进入发布包",
+    "fix": "校验实际响应与约定的字段类型",
+    "retest": "正确契约通过，错误类型被拒绝并定位到 title"
+  }]
+}

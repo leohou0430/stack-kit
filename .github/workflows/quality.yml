@@ -1,0 +1,70 @@
+name: Stack Kit
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 2 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: stack-kit-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  distribution:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      RUFF_VERSION: 0.17.7
+    strategy:
+      matrix:
+        node: ${{ fromJSON(github.event_name == 'schedule' && '["24.15.0","26"]' || '["24.15.0"]') }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+          cache-dependency-path: skills/stack-kit/assets/java-vue/web/package-lock.json
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Lint and test rules, reports and distribution
+        run: |
+          python3 -m pip install --require-hashes -r skills/stack-kit/scripts/audit-requirements.txt
+          pipx run --spec "ruff==${RUFF_VERSION}" ruff check .
+          pipx run --spec "ruff==${RUFF_VERSION}" ruff format --check .
+          pipx run --spec "mypy==2.4.1" mypy
+          python3 -m venv "$RUNNER_TEMP/skills-ref"
+          "$RUNNER_TEMP/skills-ref/bin/pip" install --quiet "git+https://github.com/agentskills/agentskills.git@83021e2be457a9b6679148719c1f6074f0ad975e#subdirectory=skills-ref"
+          "$RUNNER_TEMP/skills-ref/bin/skills-ref" validate skills/stack-kit
+          python3 -m unittest discover -s tests -v
+          python3 skills/stack-kit/scripts/package_skill.py dist/stack-kit.zip
+          unzip -q dist/stack-kit.zip -d dist
+          python3 dist/stack-kit/scripts/package_skill.py dist/repacked.zip
+          cmp dist/stack-kit.zip dist/repacked.zip
+          python3 dist/stack-kit/scripts/audit_report.py dist/stack-kit/assets/audit-example.json
+      - name: Verify extracted application
+        working-directory: dist/stack-kit/assets/java-vue
+        run: sh scripts/verify.sh --all
+      - name: Record release inventory and test mutations
+        run: |
+          python3 tests/inventory.py dist/stack-kit.zip > dist/inventory.json
+          PYTHONPATH=dist/stack-kit/assets/java-vue/scripts python3 tests/regression.py
+      - name: Check dependency advisories
+        if: github.event_name == 'schedule'
+        working-directory: dist/stack-kit/assets/java-vue/web
+        run: npm audit --audit-level=high
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: stack-kit-${{ matrix.node }}
+          path: |
+            dist/stack-kit.zip
+            dist/inventory.json

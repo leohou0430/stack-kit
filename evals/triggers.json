@@ -1,0 +1,42 @@
+[
+  {
+    "id": "create",
+    "prompt": "从零搭建一个 Java + Vue 项目，先建立依赖锁定、检查门禁、测试和 CI。",
+    "expect": true
+  },
+  {
+    "id": "audit",
+    "prompt": "发布前只读检查当前仓库的工程缺口，按规则号给出证据、最小修复和复验条件。",
+    "expect": true
+  },
+  {
+    "id": "repair",
+    "prompt": "按上一份审计报告修复所有 P0 和 P1 缺口，保留已有未提交改动。",
+    "expect": true
+  },
+  {
+    "id": "scoped",
+    "prompt": "仅检查这个前端项目的 lint、格式、类型门禁和 CI 接线，不扩展到后端。",
+    "expect": true
+  },
+  {
+    "id": "typo",
+    "prompt": "把 README 里的一个错别字改掉。",
+    "expect": false
+  },
+  {
+    "id": "rename",
+    "prompt": "把本地变量 result 重命名为 response，行为不要改变。",
+    "expect": false
+  },
+  {
+    "id": "question",
+    "prompt": "解释一下这个正则表达式匹配什么。",
+    "expect": false
+  },
+  {
+    "id": "small-fix",
+    "prompt": "修复一个空指针异常并补一条单元测试。",
+    "expect": false
+  }
+]

@@ -1,0 +1,12 @@
+# Lint and format settings for this repository's own Python (scripts, evals, tests).
+# Nothing here is distributed with the skill.
+target-version = "py310"
+# Existing modules are written with longer lines and sort imports by hand, module by module.
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "B", "UP"]
+
+[lint.per-file-ignores]
+# Tests extend sys.path with the skill directory before importing its scripts.
+"tests/*" = ["E402"]
