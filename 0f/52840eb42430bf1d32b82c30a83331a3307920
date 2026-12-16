@@ -1,0 +1,73 @@
+skills/stack-kit/scripts/package_skill.py
+  s_24da915b264595::t_25f68103fd6473 7,12-23,25,28,53-83,92-93,96
+  s_24da915b264595::t_65dc930c19f2e3 97-99
+tests/test_package.py
+  s_24da915b264595::t_25f68103fd6473 4-104
+  s_24da915b264595::t_865ce0077652a0 1-3
+tests/inventory.py
+  s_24da915b264595::t_b459fb6abca880 1-36
+  s_24da915b264595::t_f43ac1375a1663 37-39
+tests/regression.py
+  s_24da915b264595::t_22f79b6cfb24dc 1-25,27-53
+  s_24da915b264595::t_285d160292849c 26
+  s_24da915b264595::t_bbffd6497dc3a4 54-56
+evals/cases.json
+  s_24da915b264595::t_c58b53a55792ce 1-12
+evals/score.py
+  s_24da915b264595::t_c58b53a55792ce 1-46
+  s_24da915b264595::t_68d1a4a25466b8 47-49
+tests/test_reports.py
+  s_24da915b264595::t_c58b53a55792ce 1-63
+  s_24da915b264595::t_57afd14eb8c47d 64-66
+.github/dependabot.yml
+  s_24da915b264595::t_b459fb6abca880 1-14
+  s_24da915b264595::t_c274c8a2a2e87e 15-17
+.github/workflows/quality.yml
+  s_24da915b264595::t_b459fb6abca880 1-6,10,14,16-21,23,26-29,31,33-34,39,41-59
+  s_24da915b264595::t_8ad77997ac189d 7-9
+  s_24da915b264595::t_5e48a1325774d6 11-13
+  s_24da915b264595::t_f1952161417120 15
+  s_24da915b264595::t_c5bf0344433759 22
+  s_24da915b264595::t_979b34e3b4647e 24-25
+  s_24da915b264595::t_b763a433c2d079 30
+  s_24da915b264595::t_5828d3fd6a0da0 32
+  s_24da915b264595::t_4c5dbf71b3362e 35-38
+  s_24da915b264595::t_3b947c66b5cb82 40
+  s_24da915b264595::t_5591a5737f84d0 60-62
+.gitignore
+  s_24da915b264595::t_22f79b6cfb24dc 1-9
+  s_24da915b264595::t_9e33b15ffaa715 10
+tests/test_evals.py
+  s_24da915b264595::t_c58b53a55792ce 1-24
+  s_24da915b264595::t_9c7cb828dc5a77 25-27
+skills/stack-kit/assets/java-vue/MAVEN-WRAPPER-LICENSE.txt
+  s_24da915b264595::t_6d03eb39b993fc 1-202
+skills/stack-kit/assets/java-vue/MAVEN-WRAPPER-NOTICE.txt
+  s_24da915b264595::t_44df5c487534f9 1-9
+skills/stack-kit/assets/java-vue/mvnw
+  s_24da915b264595::t_ec79cdf9fecaf6 1-260
+skills/stack-kit/assets/java-vue/web/src/CatalogPage.vue
+  s_24da915b264595::t_7cec57c3a8aa86 2-3,5
+skills/stack-kit/assets/java-vue/web/src/useCatalog.ts
+  s_24da915b264595::t_8a0b27c3ef429e 1-33
+skills/stack-kit/assets/java-vue/web/test/catalog.test.ts
+  s_24da915b264595::t_2e6f9293c9d7bb 1-32
+skills/stack-kit/assets/java-vue/mvnw.cmd
+  s_24da915b264595::t_9507ec607b46a0 1-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f52840eb42430bf1d32b82c30a83331a3307920",
+  "prompts": {},
+  "sessions": {
+    "s_24da915b264595": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26aef-f853-7a71-815c-53c497d6698b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "houbaosheng <houbaosheng@inke.cn>"
+    }
+  }
+}
