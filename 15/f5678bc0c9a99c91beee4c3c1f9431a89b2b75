@@ -1,0 +1,14 @@
+.github/workflows/release.yml
+  h_1c4b92584cf711 28-37,67-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "15f5678bc0c9a99c91beee4c3c1f9431a89b2b75",
+  "prompts": {},
+  "humans": {
+    "h_1c4b92584cf711": {
+      "author": "houbaosheng <houbaosheng@inke.cn>"
+    }
+  }
+}
